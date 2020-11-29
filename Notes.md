@@ -3,7 +3,7 @@ Welcome to the QT-Tutorial-notes wiki!
 # C++ Qt Programming
 
 ## Index
-- Hello World
+- [Hello World](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes/_edit#hello-world)
 - Qt GUI Application
 - Displaying Windows
 

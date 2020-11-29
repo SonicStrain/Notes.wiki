@@ -1,8 +1,8 @@
 Welcome to the QT-Tutorial-notes wiki!
 
-#C++ Qt Programming
+# C++ Qt Programming
 
-#####Hello World
+### Hello World
 - go to **File > New** and then choose the _QT Console Application_ template.
 - Now configure your project.
 

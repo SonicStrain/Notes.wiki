@@ -28,5 +28,5 @@ The _main.cpp_ GUI application is similar to the console application except this
 MainWindow w;
 w.show();
 ```
-this generates the 'class MainWindow;'
+this generates the `class MainWindow;`
 

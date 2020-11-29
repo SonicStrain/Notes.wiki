@@ -4,8 +4,8 @@ Welcome to the QT-Tutorial-notes wiki!
 
 ## Index
 - [Hello World](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#hello-world)
-- Qt GUI Application
-- Displaying Windows
+- [Qt GUI Application](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#qt-gui-application)
+- [Displaying Windows](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#displaying-windows)
 
 
 ***

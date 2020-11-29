@@ -7,16 +7,15 @@ Welcome to the QT-Tutorial-notes wiki!
 - Now configure your project.
 
 In the _main.cpp_ file include the **QDebug** header file.
-***
+```
 #include<QDebug>
-***
+```
 Inside the main function call the **qDebug()** function.
 ```
-
 qDebug() << "Hello World";
 ```
 alternatively you can declare a **QString** and assign **"Hello World"** to it.
-***
+```
 QString mStr = "Hello World";
 qDebug() << mStr;
-***
+```

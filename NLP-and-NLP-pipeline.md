@@ -27,6 +27,12 @@ This covers the writing aspect as in this process we generate meaningful sentenc
 - Sentence Planning
 - Text Realization
 
+#### Ambiguity in NL
+- Lexical Ambiguity
+- Syntax Level Ambiguity
+- Referential Ambiguity
 
+#### NLP Process
+`Lexical Analysis` **-->** `Syntactic Analysis (Parsing)` **-->** `Semantic Analysis` **-->** `Discourse Integration` **-->** `Pragmatic Analysis`
 
 

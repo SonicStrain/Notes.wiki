@@ -22,3 +22,11 @@ qDebug() << mStr;
 
 ### Qt GUI Application
 This time create a _QT GUI Application_ from **File > New**
+
+The _main.cpp_ GUI application is similar to the console application except this one has these extra lines
+```
+MainWindow w;
+w.show();
+```
+this generates the 'class MainWindow;'
+

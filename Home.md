@@ -1,0 +1,22 @@
+Welcome to the QT-Tutorial-notes wiki!
+
+#C++ Qt Programming
+
+#####Hello World
+- go to **File > New** and then choose the _QT Console Application_ template.
+- Now configure your project.
+
+***
+In the _main.cpp_ file include the **QDebug** header file.
+'''
+#include<QDebug>
+'''
+Inside the main function call the **qDebug()** function.
+'''
+qDebug() << "Hello World";
+'''
+alternatively you can declare a _QString _ and assign "Hello World" to it.
+'''
+QString mStr = "Hello World";
+qDebug() << mStr;
+'''

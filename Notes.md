@@ -7,6 +7,7 @@ Welcome to the QT-Tutorial-notes wiki!
 - [Qt GUI Application](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#qt-gui-application)
   - [Signal and slots](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#signal-and-slots)
 - [Displaying Windows](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#displaying-windows)
+  - [forms](https://github.com/SonicStrain/QT-Tutorial-notes/wiki/Notes#forms)
 
 
 ***

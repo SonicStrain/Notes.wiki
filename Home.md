@@ -6,7 +6,6 @@ Welcome to the QT-Tutorial-notes wiki!
 - go to **File > New** and then choose the _QT Console Application_ template.
 - Now configure your project.
 
-***
 In the _main.cpp_ file include the **QDebug** header file.
 '''
 #include<QDebug>

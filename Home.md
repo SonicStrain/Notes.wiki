@@ -43,3 +43,12 @@ If you hover over you can see **F1** and press it to go to the help file for **Q
 Go to the Design Mode > **Edit Signal and Slots** and connect the button to the form and configure it to `clicked()` and `closed()`. Now build and run the GUI app. If you press the button it will close the form.
 
 
+#### Signal and Slots
+`connect()` is used to connect the signal-slot path. e.g.
+```
+connect(ui->horizontalSlider,SIGNAL(valueChanged(int)),
+        ui->progressBar,SLOT(setValue(int)))
+```
+It takes a sender which is a QObject * and generates a signal to send to the receiver which is another QObject * and the SLOT receives the signal.
+
+

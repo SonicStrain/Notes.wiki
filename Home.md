@@ -14,7 +14,7 @@ Inside the main function call the **qDebug()** function.
 ***
 qDebug() << "Hello World";
 ***
-alternatively you can declare a _QString_ and assign _"Hello World"_ to it.
+alternatively you can declare a **QString** and assign **"Hello World"** to it.
 ***
 QString mStr = "Hello World";
 qDebug() << mStr;

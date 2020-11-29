@@ -58,7 +58,7 @@ disconnect(ui->horizontalSlider,SIGNAL(valueChanged(int)),
         ui->progressBar,SLOT(setValue(int)))
 ```
 
-#### Displaying Windows
+### Displaying Windows
 - A **QAction** helps you to trigger an event.
 - In the design panel, Create a menu Item and make an action. After that drag and drop it into the tool Bar.
 - Right click on the action and **Go to slot..**

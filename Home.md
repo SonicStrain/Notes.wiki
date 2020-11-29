@@ -75,7 +75,7 @@ It will help to take the majority of space.
 right click on **Forms**  select **Qt** and select **Qt Designer Form Class** .
 In the design panel design the form.
 To show this:
-- Modal
+- Modal : can not interact with other windows
   - ```
     void MainWindow::on_actionNew_Window_triggered()
     {
@@ -84,7 +84,7 @@ To show this:
          mDilog.exec();
     }
     ```
-- Modaless
+- Modaless : can interact with multiple windows
   - In _mainwindow.h_ `#include "mydialog.h"` and create a `private:` object pointer `MyDialog *mDialog`.
   - In _mainwindow.cpp_
     ```

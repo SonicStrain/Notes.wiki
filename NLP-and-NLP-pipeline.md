@@ -33,6 +33,6 @@ This covers the writing aspect as in this process we generate meaningful sentenc
 - Referential Ambiguity
 
 #### NLP Process
-`Lexical Analysis` **-->** `Syntactic Analysis (Parsing)` **-->** `Semantic Analysis` **-->** `Discourse Integration` **-->** `Pragmatic Analysis`
+`Lexical Analysis` **-->** `Syntactic Analysis` **-->** `Semantic Analysis` **-->** `Discourse Integration` **-->** `Pragmatic Analysis`
 
 

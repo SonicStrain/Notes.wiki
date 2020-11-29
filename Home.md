@@ -19,3 +19,5 @@ alternatively you can declare a **QString** and assign **"Hello World"** to it.
 QString mStr = "Hello World";
 qDebug() << mStr;
 ```
+
+##### Qt GUI Application

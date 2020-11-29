@@ -20,4 +20,5 @@ QString mStr = "Hello World";
 qDebug() << mStr;
 ```
 
-##### Qt GUI Application
+### Qt GUI Application
+This time create a _QT GUI Application_ from **File > New*

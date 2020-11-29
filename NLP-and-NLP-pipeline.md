@@ -1,5 +1,9 @@
 # Natural Language processing
 
+#### References
+- [Ref 1](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_natural_language_processing.htm)
+- [Ref 2](https://towardsdatascience.com/natural-language-processing-pipeline-decoded-f97a4da5dbb7)
+
 Natural language is the language that human beings communicate. That means we read and write in this language. The **NLP**(Natural Language Processing) refers to an AI method for communicating with an intelligent systems using a natural language(e.g. English).
 NLP is a method that makes computers to perform useful tasks with the natural languages humans use.
 

@@ -51,4 +51,45 @@ connect(ui->horizontalSlider,SIGNAL(valueChanged(int)),
 ```
 It takes a sender which is a QObject * and generates a signal to send to the receiver which is another QObject * and the SLOT receives the signal.
 
+`disconnect()` does the opposite of `connect()` i.e. to disconnect the signal slot mechanism.
+
+```
+disconnect(ui->horizontalSlider,SIGNAL(valueChanged(int)),
+        ui->progressBar,SLOT(setValue(int)))
+```
+
+#### Displaying Windows
+- A **QAction** helps you to trigger an event.
+- In the design panel, Create a menu Item and make an action. After that drag and drop it into the tool Bar.
+- Right click on the action and **Go to slot..**
+- after selecting the signal it will generate the code.
+
+In the design panel drag and drop a **Plain Text Editor** and inside the _mainwindow.cpp_
+```
+setCentralWidget(ui->plainTextEdit);
+```
+It will help to take the majority of space.
+
+
+##### Forms
+right click on **Forms**  select **Qt** and select **Qt Designer Form Class** .
+In the design panel design the form.
+To show this:
+- Modal
+  - ```
+    void MainWindow::on_actionNew_Window_triggered()
+    {
+         MyDialog mDiaog;
+         mDialog.setModal(true);
+         mDilog.exec();
+    }
+    ```
+
+
+
+
+
+
+
+
 

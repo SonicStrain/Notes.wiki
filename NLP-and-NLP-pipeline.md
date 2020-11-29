@@ -21,5 +21,12 @@ NLU covers the reading aspect of NLP. The tasks involved in this process --
 > - Intent : Intents are similar to verbs as they refer action
 > - Entities : These are similar to noun which defines the intent
 
+#### NLG
+This covers the writing aspect as in this process we generate meaningful sentences to respond to the given text. NLG involves --
+- Text Planning
+- Sentence Planning
+- Text Realization
+
+
 
 

@@ -49,7 +49,7 @@ Go to the Design Mode > **Edit Signal and Slots** and connect the button to the 
 connect(ui->horizontalSlider,SIGNAL(valueChanged(int)),
         ui->progressBar,SLOT(setValue(int)))
 ```
-It takes a sender which is a QObject * and generates a signal to send to the receiver which is another QObject * and the SLOT receives the signal.
+It takes a sender which is a QObject * and generate a signal to send to the receiver which is another QObject * and the SLOT receives the signal.
 
 `disconnect()` does the opposite of `connect()` i.e. to disconnect the signal slot mechanism.
 

@@ -36,10 +36,10 @@ In _mainwindow.cpp_ , the `ui->setupUi(this)` creates user interface.
 Inside the _mainwindow.ui_ create a _pushButton_ i.e. drag and drop it in the Design panel.
 The **ui** pointer holds a reference to the _pushButton_ and in the _mainwindow.cpp_ you can use it like this
 ```
-ui->pushButton->setText("Hello")
+ui->pushButton->setText("Close")
 ```
 If you hover over you can see **F1** and press it to go to the help file for **QPushButton**
 
- 
+Go to the Design Mode > **Edit Signal and Slots** and connect the button to the form and configure it to `clicked()` and `closed()`. Now build and run the GUI app. If you press the button it will close the form.
 
 
